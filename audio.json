@@ -1,6 +1,6 @@
 {
   "schema": "art.lazying.musia-songs.v1",
-  "generatedAt": "2026-11-11T12:36:47.215Z",
+  "generatedAt": "2026-11-26T08:53:37.796Z",
   "baseUrl": "https://lazyingart.github.io/MusiaSongs/audio/",
   "tracks": [
     {
@@ -50,6 +50,13 @@
       "title": "Aya Home On The Breeze Ja Seed100912 20261009",
       "url": "https://lazyingart.github.io/MusiaSongs/audio/aya-home-on-the-breeze-ja-seed100912-20261009.mp3",
       "bytes": 7362363,
+      "sizeLabel": "7.0 MB"
+    },
+    {
+      "name": "baby-sonomamade-ja-112601.mp3",
+      "title": "Baby Sonomamade Ja 112601",
+      "url": "https://lazyingart.github.io/MusiaSongs/audio/baby-sonomamade-ja-112601.mp3",
+      "bytes": 7362369,
       "sizeLabel": "7.0 MB"
     },
     {
