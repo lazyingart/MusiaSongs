@@ -1,6 +1,6 @@
 {
   "schema": "art.lazying.musia-songs.v1",
-  "generatedAt": "2026-11-26T08:53:37.796Z",
+  "generatedAt": "2026-12-26T12:41:17.494Z",
   "baseUrl": "https://lazyingart.github.io/MusiaSongs/audio/",
   "tracks": [
     {
@@ -359,6 +359,13 @@
       "url": "https://lazyingart.github.io/MusiaSongs/audio/shu-dao-nan-zh-Hans-ace-20260701.mp3",
       "bytes": 4002285,
       "sizeLabel": "3.8 MB"
+    },
+    {
+      "name": "snow-on-your-shoulder-mul-20261226.mp3",
+      "title": "Snow On Your Shoulder Mul 20261226",
+      "url": "https://lazyingart.github.io/MusiaSongs/audio/snow-on-your-shoulder-mul-20261226.mp3",
+      "bytes": 6482034,
+      "sizeLabel": "6.2 MB"
     },
     {
       "name": "star-bucks-en-ace-turbo-seed-743103-20260703.mp3",
